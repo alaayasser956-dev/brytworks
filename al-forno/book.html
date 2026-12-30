@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Book a table or a room, Al Forno Norwich</title>
+  <meta name="description" content="Ask for a table, a room or the function room at Al Forno, 25 St Stephens Road, Norwich NR1 3SP. Call 01603 663994.">
+  <link rel="canonical" href="https://alfornorestaurant.co.uk/book.html">
+  <meta name="theme-color" content="#6b1420">
+  <meta property="og:title" content="Book a table or a room, Al Forno Norwich">
+  <meta property="og:description" content="Ask for a table, a room or the function room at Al Forno, 25 St Stephens Road, Norwich NR1 3SP. Call 01603 663994.">
+  <meta property="og:image" content="https://alfornorestaurant.co.uk/img/share.jpg">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="img/icon.png">
+  <link rel="preload" href="fonts/fell.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/caslon.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    document.documentElement.classList.add("has-js");
+    if (!matchMedia("(prefers-reduced-motion: reduce)").matches) document.documentElement.classList.add("motion");
+  </script>
+  <script src="script.js" defer></script>
+</head>
+<body class="claret">
+  <a class="skip" href="#main">Skip to the page</a>
+  <header class="top"><nav class="nav wrap" aria-label="Main"><a class="brand" href="index.html">Al Forno</a><ul><li><a href="menu.html">Menu</a></li><li><a href="rooms.html">Rooms</a></li><li><a href="book.html" aria-current=page>Book</a></li></ul><a class="btn" href="contact.html">Contact us</a></nav></header>
+  <main id="main">
+    <section class="book page" aria-labelledby="book-h">
+      <div class="wrap">
+        <div>
+          <h1 id="book-h">Join us</h1>
+          <form id="request" action="mailto:info@alfornorestaurant.co.uk" method="post" enctype="text/plain">
+            <fieldset>
+              <legend class="vh">What would you like to book?</legend>
+              <div class="kinds">
+                <label><input type="radio" name="kind" value="table" checked>Table</label>
+                <label><input type="radio" name="kind" value="room">Room</label>
+                <label><input type="radio" name="kind" value="function">Function room</label>
+              </div>
+            </fieldset>
+            <div class="fields">
+              <div class="field"><label for="guests">Guests</label><input id="guests" name="guests" type="number" inputmode="numeric" min="1" max="80" value="2"></div>
+              <div class="field"><label for="date">Date</label><input id="date" name="date" type="date" required aria-describedby="date-err"><span class="err" id="date-err" role="alert"></span></div>
+              <div class="field wide" data-for="table function"><label for="time">Time</label><select id="time" name="time"><option value="12:00" data-lunch>12:00 (Saturday only)</option><option value="12:30" data-lunch>12:30 (Saturday only)</option><option value="13:00" data-lunch>13:00 (Saturday only)</option><option value="13:30" data-lunch>13:30 (Saturday only)</option><option value="14:00" data-lunch>14:00 (Saturday only)</option><option selected>17:00</option><option>17:30</option><option>18:00</option><option>18:30</option><option>19:00</option><option>19:30</option><option>20:00</option><option>20:30</option><option>21:00</option><option>21:30</option></select></div>
+              <div class="field" data-for="room"><label for="nights">Nights</label><input id="nights" name="nights" type="number" inputmode="numeric" min="1" max="30" value="1"></div>
+              <div class="field" data-for="room"><label for="room">Room</label><select id="room" name="room"><option>Any room</option><option>Room 1</option><option>Room 2</option><option>Room 3</option><option>Room 4</option><option>Room 5</option><option>Room 6</option><option>Room 7</option><option>Room 8</option><option>Room 9</option><option>Room 10</option><option>Room 11</option><option>Room 12</option></select></div>
+              <div class="field"><label for="name">Name</label><input id="name" name="name" autocomplete="name" required aria-describedby="name-err"><span class="err" id="name-err" role="alert"></span></div>
+              <div class="field"><label for="phone">Phone</label><input id="phone" name="phone" type="tel" autocomplete="tel" required aria-describedby="phone-err"><span class="err" id="phone-err" role="alert"></span></div>
+              <div class="field wide"><label for="note">Anything we should know? (optional)</label><textarea id="note" name="note" rows="3"></textarea></div>
+            </div>
+            <div class="send">
+              <button class="btn" type="submit">Write my request</button>
+              <p>This opens an email to us with your details filled in. Your booking is only confirmed once we reply.</p>
+              <p id="status" role="status"></p>
+            </div>
+          </form>
+        </div>
+        <div class="visit" id="visit">
+          <div><h3>Call us</h3><a class="tel" href="tel:+441603663994">01603 663994</a></div>
+          <div><h3>Find us</h3><address>25 St Stephens Road<br>Norwich, Norfolk, NR1 3SP</address><p>Parking on site while you dine.</p><a class="link" href="https://www.google.com/maps/dir/?api=1&amp;destination=Al+Forno+Restaurant+25+St+Stephens+Road+Norwich+NR1+3SP">Get directions</a></div>
+          <div><h3>Kitchen hours</h3><dl class="times"><dt>Monday to Saturday</dt><dd>5 to 10pm</dd><dt>Saturday lunch</dt><dd>12 to 2:30pm</dd><dt>Sunday</dt><dd>Closed</dd></dl></div>
+          <div><h3>Write to us</h3><a class="link" href="mailto:info@alfornorestaurant.co.uk">info@alfornorestaurant.co.uk</a></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot"><div class="wrap"><div>
+      <p>Al Forno, 25 St Stephens Road, Norwich, NR1 3SP.<br><a href="tel:+441603663994">01603 663994</a></p>
+      <ul>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="rooms.html">Rooms</a></li>
+        <li><a href="book.html">Book</a></li>
+        <li><a href="contact.html">Contact us</a></li>
+        <li><a href="https://www.facebook.com/grillhousenorwich/">Facebook</a></li>
+        <li><a href="https://alfornorestaurant.co.uk/privacy-policy/">Privacy</a></li>
+        <li><a href="https://alfornorestaurant.co.uk/terms-conditions/">Terms</a></li>
+        <li><a href="https://alfornorestaurant.co.uk/cookie-policy/">Cookies</a></li>
+      </ul>
+  </div></div></footer>
+</body>
+</html>
